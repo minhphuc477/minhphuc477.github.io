@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Minh-Phuc Tran Le — Computer Science &amp; AI Research</title>
+  <meta name="description" content="Academic and technical portfolio of Minh-Phuc Tran Le, B.Sc. Computer Science (Database) Valedictorian focusing on verifiable/neuro-symbolic AI, data pipelines, and intelligent software systems.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header class="site-header">
+      <div class="header-main">
+        <h1>Minh-Phuc Tran Le</h1>
+        <p class="subtitle">
+          B.Sc. in Computer Science (Database) &middot; Valedictorian (1st/60) &middot; Ho Chi Minh City, Vietnam
+        </p>
+        <p class="bio">
+          I am a Computer Science and Database Systems graduate from Ho Chi Minh City Open University (CGPA 3.57/4.00, Valedictorian). My research and engineering interests focus on
+          <strong>verifiable and neuro-symbolic AI</strong>,
+          <strong>structured data-to-AI pipelines</strong>, and
+          <strong>efficient, reliable machine learning systems</strong>.
+          I am preparing applications for Master&rsquo;s/PhD programs in Data Engineering and Artificial Intelligence (DEAI / EDISS).
+        </p>
+        <nav class="links" aria-label="Profile and contact links">
+          <!-- Uncomment once a sanitized public CV PDF is placed at assets/CV.pdf -->
+          <!-- <a href="assets/CV.pdf" target="_blank" rel="noopener">CV (PDF)</a>
+          <span class="sep">&middot;</span> -->
+          <a href="https://github.com/minhphuc477" target="_blank" rel="noopener">GitHub</a>
+          <span class="sep">&middot;</span>
+          <a href="https://www.linkedin.com/in/minhphucletran-vincentsialia" target="_blank" rel="noopener">LinkedIn</a>
+          <span class="sep">&middot;</span>
+          <a href="mailto:phucworkm@gmail.com">phucworkm@gmail.com</a>
+          <span class="sep">&middot;</span>
+          <a href="https://drive.google.com/drive/folders/1Df9UhLk-NmdYOsNx1odl2XeKsPnSf3NE?usp=drive_link" target="_blank" rel="noopener">Academic Transcript</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section id="projects" class="section">
+        <h2>Featured Research &amp; Engineering</h2>
+
+        <article class="project-item">
+          <div class="project-header">
+            <h3>Neural-Symbolic Dungeon Generation via Mission Graphs</h3>
+            <span class="tag">Graduation Thesis &middot; 9.5/10</span>
+          </div>
+          <p>
+            <strong>Problem &amp; Contribution:</strong> Engineered a structured data-to-AI pipeline on the VGLC <em>The Legend of Zelda</em> dataset (459 rooms across 18 dungeons), aligning room grids, mission graphs, and gameplay labels into a unified schema before training a VQ-VAE and GraphGPS-conditioned latent diffusion model.
+          </p>
+          <p>
+            <strong>Methods &amp; Takeaway:</strong> Enforced global playability with rule-based symbolic repair and pathfinding checks, eliminating marker overwrites (29.2% to 0%) and raising holdout Dungeon 9 playability to 91.0% with zero exact-copying.
+          </p>
+        </article>
+
+        <article class="project-item">
+          <div class="project-header">
+            <h3>Parameter-Efficient Adaptation for OOD Medical Image Segmentation</h3>
+            <span class="tag">Ongoing Research</span>
+          </div>
+          <p>
+            <strong>Problem &amp; Contribution:</strong> Designed a lightweight query-based segmentation decoder on LoRA-tuned DINOv2 with spherical supervision (1.04M trainable parameters) to improve out-of-distribution generalization and confidence calibration.
+          </p>
+          <p>
+            <strong>Methods &amp; Takeaway:</strong> Evaluated across five polyp segmentation benchmarks, achieving 88.0% mean Dice (mDice) and reducing Expected Calibration Error (ECE) by 49%&ndash;62% on unseen datasets.
+          </p>
+        </article>
+
+        <article class="project-item">
+          <div class="project-header">
+            <h3>Sub-Pixel Recovery in Ultra-Lightweight Crowd Counting</h3>
+            <span class="tag">Ongoing Research</span>
+          </div>
+          <p>
+            <strong>Problem &amp; Contribution:</strong> Built an ultra-lightweight sub-pixel counting head on MobileNetV4-FPN (&lt;230k parameters) targeting real-time CPU deployment under strict stride constraints.
+          </p>
+          <p>
+            <strong>Methods &amp; Takeaway:</strong> Achieved single-thread CPU inference under 75 ms at 512&times;512 resolution while reaching 57.5 MAE on ShanghaiTech Part A and 8.9 MAE on Part B.
+          </p>
+          <p class="project-links">
+            <a href="https://github.com/minhphuc477/crowd-counting-lightweight/tree/RMR" target="_blank" rel="noopener">GitHub Repository</a>
+          </p>
+        </article>
+
+        <article class="project-item">
+          <div class="project-header">
+            <h3>Context-Aware NPC Dialogue via Game State Extraction</h3>
+            <span class="tag">Undergraduate Research</span>
+          </div>
+          <p>
+            <strong>Problem &amp; Contribution:</strong> Built an Unreal Engine 5 (UE5) context-extraction module that structures live game state into clean prompts for real-time NPC interaction.
+          </p>
+          <p>
+            <strong>Methods &amp; Takeaway:</strong> Fine-tuned a local LLM with Quantized LoRA (QLoRA) for persona consistency and low-latency runtime inference.
+          </p>
+        </article>
+      </section>
+
+      <section id="publications" class="section">
+        <h2>Manuscripts &amp; Research Status</h2>
+        <ul class="pub-list">
+          <li class="pub-item">
+            <div class="pub-title">Parameter-Efficient Adaptation for Out-of-Distribution Medical Image Segmentation</div>
+            <div class="pub-authors"><strong>Minh-Phuc Tran Le</strong></div>
+            <div class="pub-meta">
+              <span class="status-badge">Ongoing Research</span>
+              <span class="venue">Independent Research (Nov. 2026 &ndash; Present)</span>
+            </div>
+          </li>
+          <li class="pub-item">
+            <div class="pub-title">Sub-Pixel Recovery in Ultra-Lightweight Crowd Counting</div>
+            <div class="pub-authors"><strong>Minh-Phuc Tran Le</strong></div>
+            <div class="pub-meta">
+              <span class="status-badge">Ongoing Research</span>
+              <span class="venue">Independent Research (Aug. 2026 &ndash; Present)</span>
+            </div>
+          </li>
+        </ul>
+      </section>
+
+      <section id="experience" class="section">
+        <h2>Research &amp; Engineering Experience</h2>
+        <ul class="edu-list">
+          <li class="exp-item">
+            <div class="edu-row">
+              <strong>Short-Term Research Intern &mdash; SIIT, Thammasat University</strong>
+              <span class="edu-date">Jan. 2026 &ndash; Mar. 2026</span>
+            </div>
+            <div class="edu-sub">Pathum Thani, Thailand &middot; Developed AI search policies over ECS game-state data, FastAPI endpoints, and ML research on procedural content generation.</div>
+          </li>
+          <li class="exp-item">
+            <div class="edu-row">
+              <strong>Deep Learning Engineer &amp; QA Tester (Freelance)</strong>
+              <span class="edu-date">Jun. 2025 &ndash; Present</span>
+            </div>
+            <div class="edu-sub">Delivered end-to-end DL pipelines (data prep, tuning, validation, handover) and executed functional/API testing with Postman.</div>
+          </li>
+          <li class="exp-item">
+            <div class="edu-row">
+              <strong>Teaching Assistant &mdash; Ho Chi Minh City Open University</strong>
+              <span class="edu-date">Dec. 2024 &ndash; May 2026</span>
+            </div>
+            <div class="edu-sub">Supported core CS courses through assignment/exam grading, code review, and debugging data structures with undergraduates.</div>
+          </li>
+        </ul>
+      </section>
+
+      <section id="education" class="section">
+        <h2>Education &amp; Honors</h2>
+        <ul class="edu-list">
+          <li class="exp-item">
+            <div class="edu-row">
+              <strong>B.Sc. in Computer Science (Major: Database)</strong>
+              <span class="edu-date">Oct. 2022 &ndash; Sep. 2026</span>
+            </div>
+            <div class="edu-sub">
+              <a href="https://dtdb.ou.edu.vn" target="_blank" rel="noopener">School of Advanced Study</a>, Ho Chi Minh City Open University &middot; CGPA: 3.57/4.00 &middot; Valedictorian (1st/60)
+            </div>
+          </li>
+          <li class="exp-item">
+            <div class="edu-row">
+              <strong>Selected Honors &amp; Certifications</strong>
+            </div>
+            <div class="edu-sub">
+              100% Merit Scholarship (7/9 semesters, OU) &middot; Top 10 Finalist, Swinburne Vietnam Hackathon (2025) &middot; Samsung Innovation Campus AI Track (&gt;90% avg, 354 hrs, 2025)
+            </div>
+          </li>
+        </ul>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>&copy; <span id="year">2026</span> Minh-Phuc Tran Le. Minimal static site for GitHub Pages.</p>
+    </footer>
+  </div>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
