@@ -14,9 +14,9 @@
       <div class="nav-links">
         <a href="#news">News</a>
         <a href="#research">Research</a>
+        <a href="#engineering">Engineering</a>
         <a href="#experience">Experience</a>
         <a href="#education">Education</a>
-        <a href="#skills">Skills</a>
       </div>
     </div>
   </nav>
@@ -27,31 +27,27 @@
         <div class="header-main">
           <h1>Minh-Phuc Tran Le</h1>
           <p class="subtitle">
-            B.Sc. in Computer Science (Database) &middot; Valedictorian (1st/60) &middot; Ho Chi Minh City, Vietnam
+            B.Sc. in Computer Science (Database) &middot; Valedictorian (1st/60) &middot; Ho Chi Minh City, Vietnam &middot; Open to relocate
           </p>
           <p class="bio">
             I am a Computer Science and Database Systems graduate from
             <a href="https://dtdb.ou.edu.vn" target="_blank" rel="noopener">Ho Chi Minh City Open University</a>
-            (CGPA 3.57/4.00, Valedictorian). My research and engineering interests span
+            (CGPA 3.57/4.00, Valedictorian). My research and engineering work focuses on
             <strong>verifiable and neuro-symbolic AI</strong>,
             <strong>structured data-to-AI pipelines</strong>, and
             <strong>efficient, well-calibrated machine learning systems</strong>.
             I am currently seeking graduate research opportunities (M.Sc./Ph.D.) in Computer Science, Artificial Intelligence, and Data Engineering.
           </p>
           <nav class="links" aria-label="Profile and contact links">
-            <!-- Uncomment once a sanitized public CV PDF is placed at assets/CV.pdf -->
-            <!-- <a class="pill-link" href="assets/CV.pdf" target="_blank" rel="noopener">CV (PDF)</a> -->
+            <a class="pill-link" href="assets/CV.pdf" target="_blank" rel="noopener">Download CV (PDF)</a>
             <a class="pill-link" href="mailto:phucworkm@gmail.com">phucworkm@gmail.com</a>
             <a class="pill-link" href="https://github.com/minhphuc477" target="_blank" rel="noopener">GitHub</a>
             <a class="pill-link" href="https://www.linkedin.com/in/minhphucletran-vincentsialia" target="_blank" rel="noopener">LinkedIn</a>
-            <a class="pill-link" href="https://drive.google.com/drive/folders/1Df9UhLk-NmdYOsNx1odl2XeKsPnSf3NE?usp=drive_link" target="_blank" rel="noopener">Transcript</a>
           </nav>
         </div>
-        <!-- Optional: place a square portrait at assets/profile.jpg and uncomment below
         <div class="header-photo">
-          <img src="assets/profile.jpg" alt="Minh-Phuc Tran Le" loading="lazy">
+          <img src="assets/profile.jpg" alt="Minh-Phuc Tran Le">
         </div>
-        -->
       </div>
     </header>
 
@@ -68,20 +64,23 @@
       </section>
 
       <section id="research" class="section">
-        <h2>Selected Research &amp; Projects</h2>
+        <h2>Selected Research</h2>
 
         <article class="project-item">
           <div class="project-header">
-            <h3>Parameter-Efficient Adaptation for Out-of-Distribution Medical Image Segmentation</h3>
-            <span class="tag">Ongoing Research &middot; Nov 2026 &ndash; Present</span>
+            <h3>Neural-Symbolic Dungeon Generation via Mission Graphs</h3>
+            <span class="tag">B.Sc. Thesis (9.5/10) &middot; Jan &ndash; Jun 2026</span>
           </div>
-          <p class="project-authors"><strong>Minh-Phuc Tran Le</strong> &middot; Independent Research</p>
-          <p>
-            <strong>Contribution:</strong> Designed a lightweight query-based segmentation decoder on LoRA-tuned DINOv2 with spherical supervision (1.04M trainable parameters) to improve out-of-distribution generalization and confidence calibration.
+          <p class="project-authors">
+            <strong>Minh-Phuc Tran Le</strong> &middot; Academic Feedback:
+            <a href="https://scholar.google.com/citations?user=AW3A3vwAAAAJ&hl=en" target="_blank" rel="noopener">Asst. Prof. Dr. Sanggyu Nam</a>
           </p>
           <p>
-            <strong>Key Result:</strong> Evaluated across five polyp segmentation benchmarks, achieving 88.0% mean Dice (mDice) and reducing Expected Calibration Error (ECE) by 49%&ndash;62% on unseen datasets.
+            Engineered a structured data-to-AI pipeline on the VGLC <em>The Legend of Zelda</em> dataset (459 rooms across 18 dungeons), aligning room grids, mission graphs, and gameplay labels into a unified schema for a VQ-VAE and GraphGPS-conditioned latent diffusion model. Rule-based symbolic repair and pathfinding checks eliminated marker overwrites (29.2% &rarr; 0%) and raised holdout Dungeon 9 playability to 91.0% with zero exact-copying.
           </p>
+          <div class="project-links">
+            <a class="pill-link" href="https://github.com/minhphuc477/KLTN" target="_blank" rel="noopener">Code &amp; Thesis Repo (GitHub)</a>
+          </div>
         </article>
 
         <article class="project-item">
@@ -91,10 +90,7 @@
           </div>
           <p class="project-authors"><strong>Minh-Phuc Tran Le</strong> &middot; Independent Research</p>
           <p>
-            <strong>Contribution:</strong> Built an ultra-lightweight sub-pixel counting head on MobileNetV4-FPN (&lt;230k parameters) targeting real-time CPU deployment under strict stride constraints.
-          </p>
-          <p>
-            <strong>Key Result:</strong> Achieved single-thread CPU inference under 75 ms at 512&times;512 resolution while reaching 57.5 MAE on ShanghaiTech Part A and 8.9 MAE on Part B.
+            Built an ultra-lightweight sub-pixel counting head on MobileNetV4-FPN (&lt;230k parameters) targeting real-time CPU deployment under strict stride constraints, achieving single-thread CPU inference under 75 ms at 512&times;512 resolution with 57.5 MAE on ShanghaiTech Part A and 8.9 MAE on Part B.
           </p>
           <div class="project-links">
             <a class="pill-link" href="https://github.com/minhphuc477/crowd-counting-lightweight/tree/RMR" target="_blank" rel="noopener">Code (GitHub)</a>
@@ -103,19 +99,12 @@
 
         <article class="project-item">
           <div class="project-header">
-            <h3>Neural-Symbolic Dungeon Generation via Mission Graphs</h3>
-            <span class="tag">B.Sc. Thesis (9.5/10) &middot; Jan &ndash; Jun 2026</span>
+            <h3>Parameter-Efficient Adaptation for OOD Medical Image Segmentation</h3>
+            <span class="tag">Ongoing Research &middot; Nov 2026 &ndash; Present</span>
           </div>
-          <p class="project-authors">
-            <strong>Minh-Phuc Tran Le</strong> &middot; Supervised by
-            <a href="https://www.researchgate.net/profile/Dat-Nguyen-112/research" target="_blank" rel="noopener">Prof. Nguyen Tien Dat</a> &amp;
-            <a href="https://scholar.google.com/citations?user=S_ooTMUAAAAJ&hl=en" target="_blank" rel="noopener">Dr. Le Quang Minh</a>
-          </p>
+          <p class="project-authors"><strong>Minh-Phuc Tran Le</strong> &middot; Independent Research</p>
           <p>
-            <strong>Contribution:</strong> Engineered a structured data-to-AI pipeline on the VGLC <em>The Legend of Zelda</em> dataset (459 rooms across 18 dungeons), aligning room grids, mission graphs, and gameplay labels into a unified schema before training a VQ-VAE and GraphGPS-conditioned latent diffusion model.
-          </p>
-          <p>
-            <strong>Key Result:</strong> Enforced global playability with rule-based symbolic repair and pathfinding checks, eliminating marker overwrites (29.2% to 0%) and raising holdout Dungeon 9 playability to 91.0% with zero exact-copying.
+            Designed a lightweight query-based segmentation decoder on LoRA-tuned DINOv2 with spherical supervision (1.04M trainable parameters), reaching 88.0% mDice across five polyp benchmarks and reducing Expected Calibration Error (ECE) by 49%&ndash;62% on unseen datasets.
           </p>
         </article>
 
@@ -126,11 +115,28 @@
           </div>
           <p class="project-authors"><strong>Minh-Phuc Tran Le</strong> &middot; Ho Chi Minh City Open University</p>
           <p>
-            <strong>Contribution:</strong> Built an Unreal Engine 5 (UE5) context-extraction module that structures live game state into clean prompts for real-time NPC interaction.
+            Built an Unreal Engine 5 (UE5) context-extraction module that structures live game state into clean prompts for real-time NPC interaction, paired with a local LLM fine-tuned via Quantized LoRA (QLoRA) for persona consistency and low-latency inference.
           </p>
+          <div class="project-links">
+            <a class="pill-link" href="https://github.com/minhphuc477/NPC-AI" target="_blank" rel="noopener">Code (GitHub)</a>
+          </div>
+        </article>
+      </section>
+
+      <section id="engineering" class="section">
+        <h2>Engineering Showcase</h2>
+
+        <article class="project-item">
+          <div class="project-header">
+            <h3>Smart Summarizer</h3>
+            <span class="tag">Full-Stack &amp; AI Systems</span>
+          </div>
           <p>
-            <strong>Key Result:</strong> Fine-tuned a local LLM with Quantized LoRA (QLoRA) for persona consistency and low-latency runtime inference.
+            Built a collaborative summarization and knowledge-management web application using Next.js and Supabase Realtime, featuring client-side encryption, semantic search, and automated unit/integration testing with Jest.
           </p>
+          <div class="project-links">
+            <a class="pill-link" href="https://github.com/minhphuc477/smart-summarizer-master" target="_blank" rel="noopener">Code (GitHub)</a>
+          </div>
         </article>
       </section>
 
@@ -146,27 +152,29 @@
               Pathum Thani, Thailand &middot; Advisor:
               <a href="https://scholar.google.com/citations?user=AW3A3vwAAAAJ&hl=en" target="_blank" rel="noopener">Asst. Prof. Dr. Sanggyu Nam</a>
             </div>
-            <p class="exp-desc">Contributed to a master&rsquo;s research project by developing AI search policies over Entity-Component-System (ECS) game-state data, FastAPI endpoints, and ML experiments on procedural content generation.</p>
+            <p class="exp-desc">
+              Contributed to <a href="https://github.com/GrapesGoober/flanker" target="_blank" rel="noopener">Project Flanker</a>, developing AI search policies over Entity-Component-System (ECS) game-state data (<code>flanker_ai</code>), FastAPI endpoints (<code>webapi</code>), and automated <code>pytest</code> suites alongside ML research on procedural content generation.
+            </p>
           </li>
           <li class="exp-item">
             <div class="edu-row">
               <strong>Deep Learning Engineer &amp; QA Tester (Freelance)</strong>
               <span class="edu-date">Jun 2025 &ndash; Present</span>
             </div>
-            <p class="exp-desc">Deliver end-to-end deep learning pipelines (data preparation, model tuning, metric validation, and handover) and execute functional/API testing with Postman and reproducible defect reporting.</p>
+            <p class="exp-desc">Deliver end-to-end deep learning pipelines (data preparation, model tuning, metric validation, handover) and functional/API testing with Postman.</p>
           </li>
           <li class="exp-item">
             <div class="edu-row">
               <strong>Teaching Assistant &mdash; Ho Chi Minh City Open University</strong>
               <span class="edu-date">Dec 2024 &ndash; May 2026</span>
             </div>
-            <p class="exp-desc">Supported core CS courses by grading assignments and exams, reviewing student code, and helping undergraduates trace bugs to data structure errors.</p>
+            <p class="exp-desc">Supported core CS courses through assignment/exam grading, code review, and debugging data structures with undergraduates.</p>
           </li>
         </ul>
       </section>
 
       <section id="education" class="section">
-        <h2>Education &amp; Honors</h2>
+        <h2>Education &amp; Stack</h2>
         <ul class="edu-list">
           <li class="exp-item">
             <div class="edu-row">
@@ -174,45 +182,21 @@
               <span class="edu-date">Oct 2022 &ndash; Sep 2026</span>
             </div>
             <div class="edu-sub">
-              <a href="https://dtdb.ou.edu.vn" target="_blank" rel="noopener">School of Advanced Study</a>, Ho Chi Minh City Open University &middot; CGPA: 3.57/4.00 &middot; Valedictorian (1st/60)
+              <a href="https://dtdb.ou.edu.vn" target="_blank" rel="noopener">School of Advanced Study</a>, Ho Chi Minh City Open University &middot; CGPA: 3.57/4.00 &middot; Valedictorian (1st/60) &middot; 100% Merit Scholarship (7/9 semesters)
             </div>
-            <p class="exp-desc">Selected Coursework: Data Structures &amp; Algorithms II (10.0), Advanced Database (9.8), Artificial Intelligence (9.8), Database (9.4), Data Mining (8.4).</p>
           </li>
           <li class="exp-item">
-            <div class="edu-row">
-              <strong>Honors &amp; Certifications</strong>
+            <div class="edu-sub">
+              <strong>Core Stack:</strong> Python, C++, C#, SQL, Java &middot; PyTorch, TensorFlow, SQL Server, Diffusion Models, VQ-VAE, GNNs &middot; FastAPI, Next.js, Unreal Engine 5, Git, pytest, Jest, Postman &middot; English (CEFR B2 / IELTS 6.0). Full coursework and honors are in the <a href="assets/CV.pdf" target="_blank" rel="noopener">CV (PDF)</a>.
             </div>
-            <ul class="compact-bullets">
-              <li><strong>100% Merit Scholarship</strong> (7 of 9 semesters, GPA &ge; 3.6 &amp; conduct &ge; 90), Ho Chi Minh City Open University, 2022&ndash;2026 (<a href="https://drive.google.com/drive/folders/1Df9UhLk-NmdYOsNx1odl2XeKsPnSf3NE?usp=drive_link" target="_blank" rel="noopener">Transcript &amp; Records</a>).</li>
-              <li><strong>Top 10 Finalist</strong>, Swinburne Vietnam Hackathon (2025).</li>
-              <li><strong>Samsung Innovation Campus &mdash; AI Track</strong> (&gt;90% average score, 354 hours, Sep 2025; <a href="https://drive.google.com/file/d/1RS-i_ezfIODegrT0MtwKhks0_55s5U9i/view?pli=1" target="_blank" rel="noopener">Certificate</a>).</li>
-            </ul>
           </li>
         </ul>
-      </section>
-
-      <section id="skills" class="section">
-        <h2>Technical Skills &amp; Languages</h2>
-        <dl class="skills-grid">
-          <dt>Programming</dt>
-          <dd>Python, C++, C#, SQL, Java</dd>
-          <dt>Data &amp; AI/ML</dt>
-          <dd>PyTorch, TensorFlow, SQL Server, Diffusion Models, VQ-VAE, Graph Neural Networks (GNNs)</dd>
-          <dt>Tools &amp; QA</dt>
-          <dd>Git, Postman, JUnit, Jest, pytest, Unreal Engine 5, VS Code, Jupyter Notebook</dd>
-          <dt>Languages</dt>
-          <dd>Vietnamese (Native); English (CEFR B2, <a href="https://drive.google.com/file/d/1Q6sAq-fJwj8KuV4DaWhI7Y31HxlOriRZ/view?usp=sharing" target="_blank" rel="noopener">IELTS 6.0</a>); Spanish (A1)</dd>
-        </dl>
       </section>
     </main>
 
     <footer class="site-footer">
-      <p>&copy; <span id="year">2026</span> Minh-Phuc Tran Le &middot; Last updated December 2026.</p>
+      <p>&copy; 2026 Minh-Phuc Tran Le &middot; Last updated December 2026.</p>
     </footer>
   </div>
-
-  <script>
-    document.getElementById('year').textContent = new Date().getFullYear();
-  </script>
 </body>
 </html>
