@@ -272,8 +272,15 @@ a:focus-visible {
   margin: 0.75rem 0 0;
 }
 
+.figure-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.65rem;
+}
+
 .project-figure img {
-  max-width: 100%;
+  display: block;
+  width: 100%;
   height: auto;
   border-radius: 5px;
   border: 1px solid var(--border);
@@ -389,6 +396,10 @@ a:focus-visible {
   .news-list li {
     flex-direction: column;
     gap: 0.1rem;
+  }
+
+  .figure-grid {
+    grid-template-columns: 1fr;
   }
 
   .skills-grid {

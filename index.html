@@ -78,6 +78,13 @@
           <p>
             Engineered a structured data-to-AI pipeline on the VGLC <em>The Legend of Zelda</em> dataset (459 rooms across 18 dungeons), aligning room grids, mission graphs, and gameplay labels into a unified schema for a VQ-VAE and GraphGPS-conditioned latent diffusion model. Rule-based symbolic repair and pathfinding checks eliminated marker overwrites (29.2% &rarr; 0%) and raised holdout Dungeon 9 playability to 91.0% with zero exact-copying.
           </p>
+          <figure class="project-figure">
+            <div class="figure-grid">
+              <img src="assets/thesis-dungeon-generated.png" alt="Generated Zelda dungeon layout from the VQ-VAE and GraphGPS-conditioned latent diffusion model" loading="lazy">
+              <img src="assets/thesis-dungeon-verified.png" alt="Verified playable path from Start to Key to Locked Door to Goal after symbolic repair" loading="lazy">
+            </div>
+            <figcaption>Left: Generated dungeon layout. Right: Verified progression path (Start &rarr; Key &rarr; Locked Door &rarr; Goal) enforced by symbolic repair and pathfinding checks.</figcaption>
+          </figure>
           <div class="project-links">
             <a class="pill-link" href="https://github.com/minhphuc477/KLTN" target="_blank" rel="noopener">Code &amp; Thesis Repo (GitHub)</a>
           </div>
