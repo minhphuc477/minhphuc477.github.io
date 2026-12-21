@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Research — Minh-Phuc Le Tran</title>
+  <meta name="description" content="Selected research projects by Minh-Phuc Le Tran.">
+  <link rel="stylesheet" href="style.css">
+  <script src="theme.js"></script>
+</head>
+<body>
+  <header class="top-bar">
+    <div class="top-bar-inner">
+      <a class="site-brand" href="index.html">Minh-Phuc Le Tran</a>
+      <button id="theme-toggle" class="theme-toggle" type="button">Dark mode</button>
+    </div>
+  </header>
+
+  <div class="container">
+    <section class="profile-header">
+      <div class="profile-photo">
+        <img src="assets/profile.jpg" alt="Minh-Phuc Le Tran">
+      </div>
+      <div class="profile-info">
+        <h1>Minh-Phuc Le Tran</h1>
+        <p class="profile-role">B.Sc. in Computer Science (Database) &middot; Valedictorian (1st/60)</p>
+        <p class="profile-meta">Ho Chi Minh City Open University &middot; Ho Chi Minh City, Vietnam &middot; Open to relocate</p>
+        <div class="links">
+          <a class="pill-link" href="assets/CV.pdf" target="_blank" rel="noopener">Download CV (PDF)</a>
+          <a class="pill-link" href="mailto:phucworkm@gmail.com">phucworkm@gmail.com</a>
+          <a class="pill-link" href="https://github.com/minhphuc477" target="_blank" rel="noopener">GitHub</a>
+          <a class="pill-link" href="https://www.linkedin.com/in/minhphucletran-vincentsialia" target="_blank" rel="noopener">LinkedIn</a>
+        </div>
+      </div>
+    </section>
+
+    <nav class="page-tabs" aria-label="Profile pages">
+      <a href="index.html">Overview</a>
+      <a href="news.html">News</a>
+      <a href="research.html" class="active">Research</a>
+      <a href="engineering.html">Engineering</a>
+      <a href="experience.html">Experience &amp; Education</a>
+    </nav>
+
+    <main class="page-content">
+      <h2>Selected Research</h2>
+
+      <article class="project-item">
+        <div class="project-header">
+          <h3>Neural-Symbolic Dungeon Generation via Mission Graphs</h3>
+          <span class="tag">B.Sc. Thesis (9.5/10) &middot; Jan &ndash; Jun 2026</span>
+        </div>
+        <p class="project-authors">
+          <strong>Minh-Phuc Le Tran</strong> &middot; Academic Feedback:
+          <a href="https://scholar.google.com/citations?user=AW3A3vwAAAAJ&hl=en" target="_blank" rel="noopener">Asst. Prof. Dr. Sanggyu Nam</a>
+        </p>
+        <p>
+          Engineered a structured data-to-AI pipeline on the VGLC <em>The Legend of Zelda</em> dataset (459 rooms across 18 dungeons), aligning room grids, mission graphs, and gameplay labels into a unified schema for a VQ-VAE and GraphGPS-conditioned latent diffusion model. Rule-based symbolic repair and pathfinding checks eliminated marker overwrites (29.2% &rarr; 0%) and raised holdout Dungeon 9 playability to 91.0% with zero exact-copying.
+        </p>
+        <figure class="project-figure">
+          <div class="figure-grid">
+            <img src="assets/thesis-dungeon-generated.png" alt="Generated Zelda dungeon layout from the VQ-VAE and GraphGPS-conditioned latent diffusion model" loading="lazy">
+            <img src="assets/thesis-dungeon-verified.png" alt="Verified playable path from Start to Key to Locked Door to Goal after symbolic repair" loading="lazy">
+          </div>
+          <figcaption>Left: Generated dungeon layout. Right: Verified progression path (Start &rarr; Key &rarr; Locked Door &rarr; Goal) enforced by symbolic repair and pathfinding checks.</figcaption>
+        </figure>
+        <div class="project-links">
+          <a class="pill-link" href="https://github.com/minhphuc477/KLTN" target="_blank" rel="noopener">Code &amp; Thesis Repo (GitHub)</a>
+        </div>
+      </article>
+
+      <article class="project-item">
+        <div class="project-header">
+          <h3>Sub-Pixel Recovery in Ultra-Lightweight Crowd Counting</h3>
+          <span class="tag">Ongoing Research &middot; Aug 2026 &ndash; Present</span>
+        </div>
+        <p class="project-authors"><strong>Minh-Phuc Le Tran</strong> &middot; Independent Research</p>
+        <p>
+          Built an ultra-lightweight sub-pixel counting head on MobileNetV4-FPN (&lt;230k parameters) targeting real-time CPU deployment under strict stride constraints, achieving single-thread CPU inference under 75 ms at 512&times;512 resolution with 57.5 MAE on ShanghaiTech Part A and 8.9 MAE on Part B.
+        </p>
+        <figure class="project-figure">
+          <img src="assets/crowd-counting-results.jpg" alt="Test MAE vs. Parameters on ShanghaiTech Part A and JHU-CROWD++ comparing our ultra-lightweight sub-pixel counting head against literature baselines" loading="lazy">
+          <figcaption>Test MAE vs. parameter count on (a) ShanghaiTech Part A and (b) JHU-CROWD++ (N=1,600).</figcaption>
+        </figure>
+        <div class="project-links">
+          <a class="pill-link" href="https://github.com/minhphuc477/crowd-counting-lightweight/tree/RMR" target="_blank" rel="noopener">Code (GitHub)</a>
+        </div>
+      </article>
+
+      <article class="project-item">
+        <div class="project-header">
+          <h3>Parameter-Efficient Adaptation for OOD Medical Image Segmentation</h3>
+          <span class="tag">Ongoing Research &middot; Nov 2026 &ndash; Present</span>
+        </div>
+        <p class="project-authors"><strong>Minh-Phuc Le Tran</strong> &middot; Independent Research</p>
+        <p>
+          Designed a lightweight query-based segmentation decoder on LoRA-tuned DINOv2 with spherical supervision (1.04M trainable parameters), reaching 88.0% mDice across five polyp benchmarks and reducing Expected Calibration Error (ECE) by 49%&ndash;62% on unseen datasets.
+        </p>
+      </article>
+
+      <article class="project-item">
+        <div class="project-header">
+          <h3>Context-Aware NPC Dialogue via Game State Extraction</h3>
+          <span class="tag">Undergraduate Research &middot; Sep 2025 &ndash; Jan 2026</span>
+        </div>
+        <p class="project-authors"><strong>Minh-Phuc Le Tran</strong> &middot; Ho Chi Minh City Open University</p>
+        <p>
+          Built an Unreal Engine 5 (UE5) context-extraction module that structures live game state into clean prompts for real-time NPC interaction, paired with a local LLM fine-tuned via Quantized LoRA (QLoRA) for persona consistency and low-latency inference.
+        </p>
+        <div class="project-links">
+          <a class="pill-link" href="https://github.com/minhphuc477/NPC-AI" target="_blank" rel="noopener">Code (GitHub)</a>
+        </div>
+      </article>
+    </main>
+
+    <footer class="site-footer">
+      <p>&copy; 2026 Minh-Phuc Le Tran &middot; Last updated December 2026.</p>
+    </footer>
+  </div>
+</body>
+</html>
