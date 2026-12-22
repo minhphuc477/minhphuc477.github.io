@@ -3,23 +3,25 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0f4c81">
   <title>Engineering — Minh-Phuc Le Tran</title>
   <meta name="description" content="Software and ML engineering projects by Minh-Phuc Le Tran.">
-  <link rel="stylesheet" href="style.css?v=3">
-  <script src="theme.js?v=3"></script>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230f4c81'/%3E%3Ctext x='16' y='21' font-family='Arial,sans-serif' font-size='14' font-weight='700' fill='white' text-anchor='middle'%3EMP%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css?v=4">
+  <script src="theme.js?v=4"></script>
 </head>
-<body>
+<body id="top">
   <header class="top-bar">
     <div class="top-bar-inner">
       <a class="site-brand" href="index.html">Minh-Phuc Le Tran</a>
-      <button id="theme-toggle" class="theme-toggle" type="button">Dark mode</button>
+      <button id="theme-toggle" class="theme-toggle" type="button">Dark</button>
     </div>
   </header>
 
   <div class="container">
     <section class="profile-header">
       <div class="profile-photo">
-        <img src="assets/profile.jpg?v=3" alt="Minh-Phuc Le Tran">
+        <img src="assets/profile.jpg?v=4" alt="Minh-Phuc Le Tran" width="146" height="182" decoding="async">
       </div>
       <div class="profile-info">
         <h1>Minh-Phuc Le Tran</h1>
@@ -38,51 +40,53 @@
       <a href="index.html">Overview</a>
       <a href="news.html">News</a>
       <a href="research.html">Research</a>
-      <a href="engineering.html" class="active">Engineering</a>
+      <a href="engineering.html" class="active" aria-current="page">Engineering</a>
       <a href="experience.html">Experience &amp; Education</a>
     </nav>
 
     <main class="page-content">
-      <h2>Engineering Showcase</h2>
+      <div class="section-block">
+        <h2>Engineering Showcase</h2>
 
-      <article class="project-item">
-        <div class="project-header">
-          <h3>Smart Summarizer</h3>
-          <span class="tag">Full-Stack &amp; AI Systems</span>
-        </div>
-        <p>
-          Built a collaborative summarization and knowledge-management web application using Next.js and Supabase Realtime, featuring client-side encryption, semantic search, and automated unit/integration testing with Jest.
-        </p>
-        <div class="project-links">
-          <a class="pill-link" href="https://github.com/minhphuc477/smart-summarizer-master" target="_blank" rel="noopener">Code (GitHub)</a>
-        </div>
-      </article>
+        <article class="project-item">
+          <div class="project-header">
+            <h3>Smart Summarizer</h3>
+            <span class="tag">Full-Stack &amp; AI Systems</span>
+          </div>
+          <p>
+            Built a collaborative summarization and knowledge-management web application using Next.js and Supabase Realtime, featuring client-side encryption, semantic search, and automated unit/integration testing with Jest.
+          </p>
+          <div class="project-links">
+            <a class="pill-link" href="https://github.com/minhphuc477/smart-summarizer-master" target="_blank" rel="noopener">Code (GitHub)</a>
+          </div>
+        </article>
 
-      <article class="project-item">
-        <div class="project-header">
-          <h3>Project Flanker (SIIT Internship)</h3>
-          <span class="tag">Python &middot; FastAPI &middot; AI Search</span>
-        </div>
-        <p>
-          Contributed to a master&rsquo;s research project at SIIT, Thammasat University by developing AI search policies over Entity-Component-System (ECS) game-state data (<code>flanker_ai</code>), FastAPI endpoints (<code>webapi</code>), and automated <code>pytest</code> suites.
-        </p>
-        <div class="project-links">
-          <a class="pill-link" href="https://github.com/GrapesGoober/flanker" target="_blank" rel="noopener">Code (GitHub)</a>
-        </div>
-      </article>
+        <article class="project-item">
+          <div class="project-header">
+            <h3>Project Flanker (SIIT Internship)</h3>
+            <span class="tag">Python &middot; FastAPI &middot; AI Search</span>
+          </div>
+          <p>
+            Contributed to a master&rsquo;s research project at SIIT, Thammasat University by developing AI search policies over Entity-Component-System (ECS) game-state data (<code>flanker_ai</code>), FastAPI endpoints (<code>webapi</code>), and automated <code>pytest</code> suites.
+          </p>
+          <div class="project-links">
+            <a class="pill-link" href="https://github.com/GrapesGoober/flanker" target="_blank" rel="noopener">Code (GitHub)</a>
+          </div>
+        </article>
 
-      <article class="project-item">
-        <div class="project-header">
-          <h3>2D Game Engine (Mario Testbed)</h3>
-          <span class="tag">Java &middot; Gradle &middot; ImGui</span>
-        </div>
-        <p>
-          Built a custom 2D game engine and level editor testbed in Java (Gradle) with Dear ImGui tooling and a Mario-style playable demo level (<code>level.txt</code>).
-        </p>
-        <div class="project-links">
-          <a class="pill-link" href="https://github.com/minhphuc477/Game-Engine-with-Mario-test" target="_blank" rel="noopener">Code (GitHub)</a>
-        </div>
-      </article>
+        <article class="project-item">
+          <div class="project-header">
+            <h3>2D Game Engine (Mario Testbed)</h3>
+            <span class="tag">Java &middot; Gradle &middot; ImGui</span>
+          </div>
+          <p>
+            Built a custom 2D game engine and level editor testbed in Java (Gradle) with Dear ImGui tooling and a Mario-style playable demo level (<code>level.txt</code>).
+          </p>
+          <div class="project-links">
+            <a class="pill-link" href="https://github.com/minhphuc477/Game-Engine-with-Mario-test" target="_blank" rel="noopener">Code (GitHub)</a>
+          </div>
+        </article>
+      </div>
     </main>
 
     <footer class="site-footer">
