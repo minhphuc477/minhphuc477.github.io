@@ -659,3 +659,39 @@ code {
     gap: 0.15rem;
   }
 }
+
+/* Clean Print Layout */
+@media print {
+  .top-bar,
+  .page-tabs,
+  .theme-toggle,
+  .footer-links,
+  .lightbox {
+    display: none !important;
+  }
+
+  body {
+    background: #ffffff !important;
+    color: #000000 !important;
+    font-size: 11pt;
+  }
+
+  .container {
+    max-width: 100%;
+    padding: 0;
+  }
+
+  .project-item,
+  .exp-item,
+  .news-list li {
+    background: #ffffff !important;
+    border-color: #cccccc !important;
+    box-shadow: none !important;
+    break-inside: avoid;
+  }
+
+  a {
+    color: #0f4c81 !important;
+    text-decoration: none;
+  }
+}
