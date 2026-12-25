@@ -5,97 +5,93 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#0f4c81">
   <title>Engineering — Minh-Phuc Le Tran</title>
-  <meta name="description" content="Software and ML engineering projects by Minh-Phuc Le Tran.">
+  <meta name="description" content="Software engineering and ML systems projects by Minh-Phuc Le Tran.">
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230f4c81'/%3E%3Ctext x='16' y='21' font-family='Arial,sans-serif' font-size='14' font-weight='700' fill='white' text-anchor='middle'%3EMP%3C/text%3E%3C/svg%3E">
-  <link rel="stylesheet" href="style.css?v=5">
-  <script src="theme.js?v=4"></script>
+  <script>!function(){var t=localStorage.getItem('theme')||(matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light');document.documentElement.setAttribute('data-theme',t)}()</script>
+  <link rel="stylesheet" href="style.css?v=6">
+  <script src="site.js?v=6" defer></script>
 </head>
 <body id="top">
   <header class="top-bar">
     <div class="top-bar-inner">
       <a class="site-brand" href="index.html">Minh-Phuc Le Tran</a>
-      <button id="theme-toggle" class="theme-toggle" type="button">Dark</button>
+      <div class="nav-right">
+        <nav class="site-nav" aria-label="Main navigation">
+          <a href="index.html">Overview</a>
+          <a href="research.html">Research</a>
+          <a href="engineering.html" class="active" aria-current="page">Engineering</a>
+          <a href="news.html">News</a>
+          <a href="experience.html">Background</a>
+        </nav>
+        <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Toggle color theme"></button>
+      </div>
     </div>
   </header>
 
   <div class="container">
-    <section class="profile-header">
-      <div class="profile-photo">
-        <img src="assets/profile.jpg?v=4" alt="Minh-Phuc Le Tran" width="146" height="182" decoding="async">
-      </div>
-      <div class="profile-info">
-        <h1>Minh-Phuc Le Tran</h1>
-        <p class="profile-role">B.Sc. in Computer Science (Database) &middot; Valedictorian (1st/60)</p>
-        <p class="profile-meta">Ho Chi Minh City Open University &middot; Ho Chi Minh City, Vietnam &middot; Open to relocate</p>
-        <div class="links">
-          <a class="pill-link primary" href="assets/CV.pdf" target="_blank" rel="noopener">Download CV (PDF)</a>
-          <a class="pill-link" href="mailto:phucworkm@gmail.com">phucworkm@gmail.com</a>
-          <a class="pill-link" href="https://github.com/minhphuc477" target="_blank" rel="noopener">GitHub</a>
-          <a class="pill-link" href="https://www.linkedin.com/in/minhphucletran-vincentsialia" target="_blank" rel="noopener">LinkedIn</a>
-        </div>
-      </div>
-    </section>
+    <main id="page-main">
+      <header class="page-head">
+        <h1>Engineering</h1>
+        <p>Selected software systems, backend APIs, and interactive engine projects with open-source repositories.</p>
+      </header>
 
-    <nav class="page-tabs" aria-label="Profile pages">
-      <a href="index.html">Overview</a>
-      <a href="news.html">News</a>
-      <a href="research.html">Research</a>
-      <a href="engineering.html" class="active" aria-current="page">Engineering</a>
-      <a href="experience.html">Experience &amp; Education</a>
-    </nav>
-
-    <main class="page-content">
-      <div class="section-block">
-        <h2>Engineering Showcase</h2>
-
-        <article class="project-item">
-          <div class="project-header">
-            <h3>Smart Summarizer</h3>
-            <span class="tag">Full-Stack &amp; AI Systems</span>
+      <div class="eng-grid">
+        <article class="eng-card">
+          <h2>Smart Summarizer</h2>
+          <div class="tag-row">
+            <span class="tech-tag">Next.js</span>
+            <span class="tech-tag">Supabase Realtime</span>
+            <span class="tech-tag">Semantic Search</span>
+            <span class="tech-tag">Jest</span>
           </div>
           <p>
-            Built a collaborative summarization and knowledge-management web application using Next.js and Supabase Realtime, featuring client-side encryption, semantic search, and automated unit/integration testing with Jest.
+            Collaborative document summarization and knowledge-management web application featuring real-time sync, client-side encryption, semantic retrieval, and automated Jest test suites.
           </p>
-          <div class="project-links">
-            <a class="pill-link" href="https://github.com/minhphuc477/smart-summarizer-master" target="_blank" rel="noopener">Code (GitHub)</a>
+          <div class="action-row">
+            <a class="btn" href="https://github.com/minhphuc477/smart-summarizer-master" target="_blank" rel="noopener">GitHub &rarr;</a>
           </div>
         </article>
 
-        <article class="project-item">
-          <div class="project-header">
-            <h3>Project Flanker (SIIT Internship)</h3>
-            <span class="tag">Python &middot; FastAPI &middot; AI Search</span>
+        <article class="eng-card">
+          <h2>Project Flanker (SIIT)</h2>
+          <div class="tag-row">
+            <span class="tech-tag">Python</span>
+            <span class="tech-tag">FastAPI</span>
+            <span class="tech-tag">ECS</span>
+            <span class="tech-tag">pytest</span>
           </div>
           <p>
-            Contributed to a master&rsquo;s research project at SIIT, Thammasat University by developing AI search policies over Entity-Component-System (ECS) game-state data (<code>flanker_ai</code>), FastAPI endpoints (<code>webapi</code>), and automated <code>pytest</code> suites.
+            Research internship contribution at SIIT, Thammasat University: implemented AI search policies over Entity-Component-System game state (<code>flanker_ai</code>), FastAPI endpoints (<code>webapi</code>), and automated <code>pytest</code> verification.
           </p>
-          <div class="project-links">
-            <a class="pill-link" href="https://github.com/GrapesGoober/flanker" target="_blank" rel="noopener">Code (GitHub)</a>
+          <div class="action-row">
+            <a class="btn" href="https://github.com/GrapesGoober/flanker" target="_blank" rel="noopener">GitHub &rarr;</a>
           </div>
         </article>
 
-        <article class="project-item">
-          <div class="project-header">
-            <h3>2D Game Engine (Mario Testbed)</h3>
-            <span class="tag">Java &middot; Gradle &middot; ImGui</span>
+        <article class="eng-card">
+          <h2>2D Game Engine (Mario Testbed)</h2>
+          <div class="tag-row">
+            <span class="tech-tag">Java</span>
+            <span class="tech-tag">Gradle</span>
+            <span class="tech-tag">Dear ImGui</span>
           </div>
           <p>
-            Built a custom 2D game engine and level editor testbed in Java (Gradle) with Dear ImGui tooling and a Mario-style playable demo level (<code>level.txt</code>).
+            Custom 2D game engine and interactive level editor testbed written in Java with Dear ImGui tooling and a serialized Mario-style playable demo level (<code>level.txt</code>).
           </p>
-          <div class="project-links">
-            <a class="pill-link" href="https://github.com/minhphuc477/Game-Engine-with-Mario-test" target="_blank" rel="noopener">Code (GitHub)</a>
+          <div class="action-row">
+            <a class="btn" href="https://github.com/minhphuc477/Game-Engine-with-Mario-test" target="_blank" rel="noopener">GitHub &rarr;</a>
           </div>
         </article>
       </div>
     </main>
 
     <footer class="site-footer">
-      <p>&copy; 2026 Minh-Phuc Le Tran &middot; Last updated December 2026.</p>
+      <p>&copy; 2026 Minh-Phuc Le Tran &middot; Ho Chi Minh City, Vietnam</p>
       <div class="footer-links">
-        <a href="index.html">Overview</a>
-        <a href="research.html">Research</a>
+        <a href="assets/CV.pdf" target="_blank" rel="noopener">CV (PDF)</a>
         <a href="https://github.com/minhphuc477" target="_blank" rel="noopener">GitHub</a>
-        <a href="#top">Top &uarr;</a>
+        <a href="https://www.linkedin.com/in/minhphucletran-vincentsialia" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="mailto:phucworkm@gmail.com">Email</a>
       </div>
     </footer>
   </div>

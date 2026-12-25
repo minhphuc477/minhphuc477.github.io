@@ -5,65 +5,52 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#0f4c81">
   <title>News — Minh-Phuc Le Tran</title>
-  <meta name="description" content="Recent academic news and updates from Minh-Phuc Le Tran.">
+  <meta name="description" content="Recent academic milestones and updates from Minh-Phuc Le Tran.">
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230f4c81'/%3E%3Ctext x='16' y='21' font-family='Arial,sans-serif' font-size='14' font-weight='700' fill='white' text-anchor='middle'%3EMP%3C/text%3E%3C/svg%3E">
-  <link rel="stylesheet" href="style.css?v=5">
-  <script src="theme.js?v=4"></script>
+  <script>!function(){var t=localStorage.getItem('theme')||(matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light');document.documentElement.setAttribute('data-theme',t)}()</script>
+  <link rel="stylesheet" href="style.css?v=6">
+  <script src="site.js?v=6" defer></script>
 </head>
 <body id="top">
   <header class="top-bar">
     <div class="top-bar-inner">
       <a class="site-brand" href="index.html">Minh-Phuc Le Tran</a>
-      <button id="theme-toggle" class="theme-toggle" type="button">Dark</button>
+      <div class="nav-right">
+        <nav class="site-nav" aria-label="Main navigation">
+          <a href="index.html">Overview</a>
+          <a href="research.html">Research</a>
+          <a href="engineering.html">Engineering</a>
+          <a href="news.html" class="active" aria-current="page">News</a>
+          <a href="experience.html">Background</a>
+        </nav>
+        <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Toggle color theme"></button>
+      </div>
     </div>
   </header>
 
   <div class="container">
-    <section class="profile-header">
-      <div class="profile-photo">
-        <img src="assets/profile.jpg?v=4" alt="Minh-Phuc Le Tran" width="146" height="182" decoding="async">
-      </div>
-      <div class="profile-info">
-        <h1>Minh-Phuc Le Tran</h1>
-        <p class="profile-role">B.Sc. in Computer Science (Database) &middot; Valedictorian (1st/60)</p>
-        <p class="profile-meta">Ho Chi Minh City Open University &middot; Ho Chi Minh City, Vietnam &middot; Open to relocate</p>
-        <div class="links">
-          <a class="pill-link primary" href="assets/CV.pdf" target="_blank" rel="noopener">Download CV (PDF)</a>
-          <a class="pill-link" href="mailto:phucworkm@gmail.com">phucworkm@gmail.com</a>
-          <a class="pill-link" href="https://github.com/minhphuc477" target="_blank" rel="noopener">GitHub</a>
-          <a class="pill-link" href="https://www.linkedin.com/in/minhphucletran-vincentsialia" target="_blank" rel="noopener">LinkedIn</a>
-        </div>
-      </div>
-    </section>
+    <main id="page-main">
+      <header class="page-head">
+        <h1>News</h1>
+        <p>Chronological log of research milestones, academic honors, and laboratory visits.</p>
+      </header>
 
-    <nav class="page-tabs" aria-label="Profile pages">
-      <a href="index.html">Overview</a>
-      <a href="news.html" class="active" aria-current="page">News</a>
-      <a href="research.html">Research</a>
-      <a href="engineering.html">Engineering</a>
-      <a href="experience.html">Experience &amp; Education</a>
-    </nav>
-
-    <main class="page-content">
-      <div class="section-block">
-        <h2>News</h2>
-        <ul class="news-list">
-          <li><span class="news-date">Nov 2026</span> Started independent research on parameter-efficient adaptation for out-of-distribution (OOD) medical image segmentation.</li>
-          <li><span class="news-date">Sep 2026</span> Graduated as Valedictorian (1st/60, CGPA 3.57/4.00) in B.Sc. Computer Science (Database) at Ho Chi Minh City Open University.</li>
-          <li><span class="news-date">Aug 2026</span> Initiated independent research on sub-pixel recovery in ultra-lightweight crowd counting.</li>
-          <li><span class="news-date">Jun 2026</span> Defended undergraduate thesis <em>Neural-Symbolic Dungeon Generation via Mission Graphs</em> (9.5/10).</li>
-          <li><span class="news-date">Jan 2026</span> Joined <a href="https://www.siit.tu.ac.th" target="_blank" rel="noopener">SIIT, Thammasat University</a> (Thailand) as a Short-Term Research Intern.</li>
-        </ul>
-      </div>
+      <ul class="log-list">
+        <li><span class="log-date">Nov 2026</span><span>Started independent research on parameter-efficient adaptation for out-of-distribution (OOD) medical image segmentation.</span></li>
+        <li><span class="log-date">Sep 2026</span><span>Graduated as Valedictorian (1st/60, CGPA 3.57/4.00) in B.Sc. Computer Science (Database) at Ho Chi Minh City Open University.</span></li>
+        <li><span class="log-date">Aug 2026</span><span>Initiated independent research on sub-pixel recovery in ultra-lightweight crowd counting.</span></li>
+        <li><span class="log-date">Jun 2026</span><span>Defended undergraduate thesis <em>Neural-Symbolic Dungeon Generation via Mission Graphs</em> (9.5/10).</span></li>
+        <li><span class="log-date">Jan 2026</span><span>Joined <a href="https://www.siit.tu.ac.th" target="_blank" rel="noopener">SIIT, Thammasat University</a> (Thailand) as a Short-Term Research Intern.</span></li>
+      </ul>
     </main>
 
     <footer class="site-footer">
-      <p>&copy; 2026 Minh-Phuc Le Tran &middot; Last updated December 2026.</p>
+      <p>&copy; 2026 Minh-Phuc Le Tran &middot; Ho Chi Minh City, Vietnam</p>
       <div class="footer-links">
-        <a href="index.html">Overview</a>
-        <a href="research.html">Research</a>
+        <a href="assets/CV.pdf" target="_blank" rel="noopener">CV (PDF)</a>
         <a href="https://github.com/minhphuc477" target="_blank" rel="noopener">GitHub</a>
-        <a href="#top">Top &uarr;</a>
+        <a href="https://www.linkedin.com/in/minhphucletran-vincentsialia" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="mailto:phucworkm@gmail.com">Email</a>
       </div>
     </footer>
   </div>
